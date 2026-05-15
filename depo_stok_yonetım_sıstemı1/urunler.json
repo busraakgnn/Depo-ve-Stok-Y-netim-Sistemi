@@ -1,0 +1,20 @@
+[
+    {
+        "urun_id": "257",
+        "ad": "BUZDOLABI",
+        "stok": 27,
+        "fiyat": "40000"
+    },
+    {
+        "urun_id": "259",
+        "ad": "FIRIN",
+        "stok": 32,
+        "fiyat": "80000"
+    },
+    {
+        "urun_id": "260",
+        "ad": "ÇAMAŞIR MAKINASI",
+        "stok": 30,
+        "fiyat": "55000"
+    }
+]
